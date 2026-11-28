@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "stunslam",
+  "version": "${version}",
+  "name": "Stun Slam Macro",
+  "description": "يبدل تلقائياً من الفأس للميس بعد كسر الدرع.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.stunslam.StunSlamClient"] },
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "26.2", "fabric-api": "*" }
+}
